@@ -1,0 +1,72 @@
+{
+  "ledger_entries": [
+    {
+      "internal_tx_id": "TX202605150001",
+      "trade_date": "2026-05-15",
+      "booked_timestamp": "2026-05-15T09:15:01.250+05:30",
+      "isin": "INE002A01018",
+      "symbol": "RELIANCE",
+      "side": "BUY",
+      "quantity": "250",
+      "booked_price": "2880.15000000",
+      "booked_amount": "720037.5000",
+      "currency": "INR",
+      "counterparty_code": "GSASIA",
+      "account_id": "INST-EQ-042",
+      "book": "EQUITY_CASH_INR",
+      "valuation_timestamp": "2026-05-15T15:31:00+05:30",
+      "source_timezone": "Asia/Kolkata"
+    },
+    {
+      "internal_tx_id": "TX202605150002",
+      "trade_date": "2026-05-15",
+      "booked_timestamp": "2026-05-15 09:17:13.300",
+      "isin": "INE467B01029",
+      "symbol": "TCS",
+      "side": "SELL",
+      "quantity": "120",
+      "booked_price": "4155.95000000",
+      "booked_amount": "498714.0000",
+      "currency": "INR",
+      "counterparty_code": "JPMINDIA",
+      "account_id": "INST-EQ-042",
+      "book": "EQUITY_CASH_INR",
+      "valuation_timestamp": "2026-05-15 15:31:00",
+      "source_timezone": "Asia/Kolkata"
+    },
+    {
+      "internal_tx_id": "TX202605150003",
+      "trade_date": "2026-05-15",
+      "booked_timestamp": "2026-05-15 09:22:44.500",
+      "isin": "INE040A01034",
+      "symbol": "HDFCBANK",
+      "side": "BUY",
+      "quantity": "400",
+      "booked_price": "1544.90000000",
+      "booked_amount": "617960.0000",
+      "currency": "INR",
+      "counterparty_code": "CITIINDIA",
+      "account_id": "INST-EQ-042",
+      "book": "EQUITY_CASH_INR",
+      "valuation_timestamp": "2026-05-15 15:31:00",
+      "source_timezone": "Asia/Kolkata"
+    },
+    {
+      "internal_tx_id": "TX202605150005",
+      "trade_date": "2026-05-15",
+      "booked_timestamp": "2026-05-15 09:31:12.000",
+      "isin": "INE062A01020",
+      "symbol": "SBIN",
+      "side": "BUY",
+      "quantity": "1000",
+      "booked_price": "812.60000000",
+      "booked_amount": "812600.0000",
+      "currency": "INR",
+      "counterparty_code": "NOMURAINDIA",
+      "account_id": "INST-EQ-042",
+      "book": "EQUITY_CASH_INR",
+      "valuation_timestamp": "2026-05-13 15:31:00",
+      "source_timezone": "Asia/Kolkata"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: ledgerlens-postgres
+    environment:
+      POSTGRES_DB: ledgerlens
+      POSTGRES_USER: ledgerlens
+      POSTGRES_PASSWORD: ledgerlens
+    ports:
+      - "55432:5432"
+    volumes:
+      - ledgerlens_pgdata:/var/lib/postgresql/data
+      - ./db/schema.sql:/docker-entrypoint-initdb.d/001_schema.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ledgerlens -d ledgerlens"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  api:
+    build: .
+    container_name: ledgerlens-api
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      LEDGERLENS_DATABASE_URL: postgresql+psycopg://ledgerlens:ledgerlens@postgres:5432/ledgerlens
+      LEDGERLENS_ENV: docker
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./app:/app/app:ro
+      - ./db:/app/db:ro
+
+volumes:
+  ledgerlens_pgdata:

@@ -1,0 +1,41 @@
+# --- secrets / env ---
+.env
+.env.local
+.env.*.local
+
+# --- python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+venv/
+build/
+dist/
+
+# --- node / web (covered by web/.gitignore too, belt-and-braces) ---
+web/node_modules/
+web/.next/
+web/out/
+web/.vercel/
+web/*.tsbuildinfo
+
+# --- runtime artifacts ---
+*.log
+ledgerlens_pgdata/
+
+# --- local-only inputs (real tradebooks stay off GitHub) ---
+data/
+!data/.gitkeep
+!data/README.md
+
+# --- OS / editor noise ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
